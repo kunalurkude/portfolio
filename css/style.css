@@ -136,7 +136,7 @@ button, .btn { -webkit-user-select: none; user-select: none; }
 .hero__ctas { margin-top: 1.8rem; display: flex; flex-wrap: wrap; gap: .7rem; }
 
 .portrait { position: relative; margin: 0; justify-self: center; width: min(100%, 360px); aspect-ratio: 1; }
-.portrait img { position: absolute; inset: 7%; width: 86%; height: 86%; object-fit: cover; border-radius: 50%; }
+.portrait img { position: absolute; inset: 7%; width: 86%; height: 86%; object-fit: cover; border-radius: 50%; border: 2px solid var(--ink); }
 .portrait__marks { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .portrait__marks circle, .portrait__marks path { fill: none; stroke: var(--green-ink); stroke-width: 1; stroke-dasharray: 4 5; }
 .portrait__marks path { stroke-dasharray: 10 4 2 4; }
